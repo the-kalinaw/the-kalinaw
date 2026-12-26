@@ -15,7 +15,7 @@ My philosophy is simple: **if a tool or a system I need does not exist, I create
 <td width="50%" valign="top">
 <a href="https://the-kalinaw.github.io/CETs-Review/"><img src="assets/cets-review.jpg" alt="CETs Review home page. Its heading says Prepare for CETs, above a Start Reviewing button."></a>
 <h3><a href="https://the-kalinaw.github.io/CETs-Review/">CETs Review</a></h3>
-<p>I needed to review for college entrance exams, but I couldn't afford a review center. So I built one, then shared it with my peers. Free mock tests in Science, Math, Language Proficiency, and Reading Comprehension.</p>
+<p>I needed to review for college entrance exams, but I couldn't afford a review center. So I built one, then shared it with my peers. As of December 2026, it has 181 users. Free mock tests in Science, Math, Language Proficiency, and Reading Comprehension.</p>
 <p><sub>TypeScript · JavaScript · Python</sub></p>
 </td>
 <td width="50%" valign="top">
